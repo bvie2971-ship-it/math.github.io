@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f766e" />
+  <title>English Spelling Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">English Spelling Trainer</p>
+      <h1>Hear the word, spell it right, and beat the timer.</h1>
+      <p class="intro">
+        This app says an English word aloud. The player types the spelling before the countdown ends.
+      </p>
+    </section>
+
+    <section class="panel">
+      <div class="status-row">
+        <div class="stat">
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Time</span>
+          <strong id="time">10</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Word</span>
+          <strong id="wordNumber">0</strong>
+        </div>
+        <button id="shareBtn" class="share-btn" type="button">Share Game</button>
+        <button id="restartBtn" class="restart-btn" type="button">Restart</button>
+      </div>
+
+      <div class="target-card">
+        <span class="label">Spelling task</span>
+        <div id="promptWord" class="target-name">Listen and type the word</div>
+      </div>
+
+      <div id="message" class="message">Tap Hear Word and spell what you hear.</div>
+      <p class="share-note">
+        To use this on different smartphones, publish the files to one public website link and then share it.
+      </p>
+
+      <div class="controls">
+        <button id="replayBtn" class="secondary-btn" type="button">Hear Word</button>
+      </div>
+
+      <label class="input-wrap" for="answerInput">
+        <span class="label">Type the spelling</span>
+        <input id="answerInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" />
+      </label>
+
+      <button id="submitBtn" class="submit-btn" type="button">Check Answer</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
